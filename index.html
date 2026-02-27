@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>raroozbr - sobre</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- TOPO -->
+    <header class="topbar">
+        <div class="logo">Pedrin</div>
+
+        <button class="copy-link" onclick="copiarLink()">
+            LINK
+        </button>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <div class="container">
+        <h1>REDES SOCIAIS</h1>
+
+        <div class="buttons">
+            <a href="https://www.tiktok.com/@raroozbr_?lang=pt-BR" target="_blank" class="btn tiktok">
+                <i class="fab fa-tiktok"></i>
+                <span>TikTok</span>
+            </a>
+
+            <a href="https://discord.gg" target="_blank" class="btn discord">
+                <i class="fab fa-discord"></i>
+                <span>Discord</span>
+            </a>
+
+            <a href="https://www.roblox.com/pt/games/73000643771882/Olaria-PvP" target="_blank" class="btn roblox">
+                <i class="fas fa-gamepad"></i>
+                <span>Olaria PvP</span>
+            </a>
+
+            <a href="https://www.roblox.com/pt/games/15889164189/Olaria-RP" target="_blank" class="btn roblox2">
+                <i class="fas fa-cube"></i>
+                <span>Olaria RP</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- BANNER -->
+    <div class="banner">
+       <img src="https://cdn.discordapp.com/attachments/1458942319792488489/1476747062547714110/PEDRIN.png?ex=69a23f60&is=69a0ede0&hm=5ddee4e544566c49602e0a33024db806b43e7ead1fef4009889982e725378982" alt="Banner">
+    </div>
+
+    <!-- JS -->
+    <script>
+        function copiarLink() {
+            navigator.clipboard.writeText(window.location.href);
+            alert("Link do site copiado!");
+        }
+    </script>
+
+</body>
+</html>
